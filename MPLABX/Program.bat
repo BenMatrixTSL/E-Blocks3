@@ -1,0 +1,1 @@
+EB3_PIC_PROG/EB3_PIC_Prog.bat "COM13" "D:\Dev\Eblocks V3\External Compilers\MPLABX\EB3Display.X\dist\default\production\" "EB3Display.X.production"
